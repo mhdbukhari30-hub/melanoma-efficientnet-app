@@ -18,5 +18,5 @@ Aplikasi berbasis web untuk melakukan klasifikasi citra lesi kulit (**Benign / J
 ## Cara Menjalankan Aplikasi Secara Lokal
 1. Clone repository ini:
    ```bash
-   git clone [https://github.com/USERNAME_KAMU/melanoma-efficientnet-app.git](https://github.com/mhdbukhari30-hub/melanoma-efficientnet-app.git)
-   cd melanoma-efficientnet-app
+   git clone https://github.com/mhdbukhari30-hub/melanoma-efficientnet-app.git
+cd melanoma-efficientnet-app
