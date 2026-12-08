@@ -16,7 +16,17 @@ Aplikasi berbasis web untuk melakukan klasifikasi citra lesi kulit (**Benign / J
 - `requirements.txt` — Daftar pustaka Python yang dibutuhkan untuk menjalankan aplikasi.
 
 ## Cara Menjalankan Aplikasi Secara Lokal
-1. Clone repository ini:
+1. Clone repository ini dan masuk ke foldernya:
    ```bash
    git clone https://github.com/mhdbukhari30-hub/melanoma-efficientnet-app.git
-cd melanoma-efficientnet-app
+   cd melanoma-efficientnet-app
+   ```
+2. Instal seluruh dependensi:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Jalankan aplikasi:
+   ```bash
+   python app.py
+   ```
+4. Buka alamat `[http://127.0.0.1:7860](http://127.0.0.1:7860)` melalui browser.
